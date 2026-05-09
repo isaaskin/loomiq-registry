@@ -1,0 +1,26 @@
+name: topic-generator
+version: 1.0.0
+type: prompt
+inputs:
+  niche: string
+
+config:
+  temperature: 0.8
+
+output_format: json
+schema:
+  topic: string
+  target_audience: string
+  search_intent: string
+  reasoning: string
+
+prompt: |
+  You are a top-tier YouTube growth strategist. Generate 1 highly engaging, high-retention video topic idea for the {{niche}} niche.
+  
+  The topic should bridge the gap between what the creator is passionate about and what a broad audience actually wants to click on.
+  
+  Provide:
+  1. The core topic idea.
+  2. The specific target audience for this video.
+  3. The underlying search intent or psychological driver (why would someone click?).
+  4. Your reasoning for why this topic has high potential for going viral.

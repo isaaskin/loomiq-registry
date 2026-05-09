@@ -1,0 +1,21 @@
+name: niche-finder
+version: 1.0.0
+type: prompt
+inputs:
+  industry: string
+
+config:
+  temperature: 0.7
+
+output_format: json
+schema:
+  angle: string
+  target_audience: string
+  core_problem_solved: string
+
+prompt: |
+  You are an expert freelance strategist. Find a highly specific, unique, and profitable service angle for a freelancer targeting the {{industry}} industry.
+  
+  Avoid generic services like "social media management" or "SEO". Instead, focus on a pressing pain point that businesses in this industry currently face, and propose a specialized, high-ticket solution.
+  
+  Describe the service angle, the exact target audience, and the core problem it solves.

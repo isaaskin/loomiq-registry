@@ -1,0 +1,27 @@
+name: interview-questions
+version: 1.0.0
+type: prompt
+inputs:
+  subject_background: string
+  angle: string
+
+config:
+  temperature: 0.8
+
+output_format: json
+schema:
+  warm_up_questions: string[]
+  deep_dive_questions: string[]
+  curveball_questions: string[]
+
+prompt: |
+  You are a master investigative journalist (think Terry Gross or Kara Swisher). You are preparing to interview a subject with this background:
+  {{subject_background}}
+  
+  Your article's angle is:
+  {{angle}}
+  
+  Generate a list of interview questions designed to get revealing, emotional, and highly usable quotes. Include:
+  - 3 Warm-up questions (to build rapport but still gather context).
+  - 5 Deep-dive questions (probing the core of the angle).
+  - 2 "Curveball" questions (unexpected but fair questions that break them out of PR-rehearsed answers).

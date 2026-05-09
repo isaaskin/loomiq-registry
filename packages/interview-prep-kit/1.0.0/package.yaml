@@ -1,0 +1,17 @@
+name: interview-prep-kit
+version: 1.0.0
+type: pipeline
+inputs:
+  current_event: string
+  subject_background: string
+steps:
+  - id: angle
+    uses: article-angle-generator
+    with:
+      current_event: "{{current_event}}"
+
+  - id: questions
+    uses: interview-questions
+    with:
+      subject_background: "{{subject_background}}"
+      angle: "{{angle.output.angle}}"

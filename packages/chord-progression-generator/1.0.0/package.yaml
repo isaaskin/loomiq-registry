@@ -1,0 +1,28 @@
+name: chord-progression-generator
+version: 1.0.0
+type: prompt
+inputs:
+  lyrics: string
+  genre: string
+
+config:
+  temperature: 0.7
+
+output_format: json
+schema:
+  key: string
+  tempo_bpm: number
+  verse_progression: string
+  chorus_progression: string
+  bridge_progression: string
+  musical_notes: string
+
+prompt: |
+  You are an expert music theorist and producer. Read these lyrics for a {{genre}} song:
+  
+  {{lyrics}}
+  
+  Suggest a compelling musical foundation for these lyrics. Provide:
+  1. The key and estimated tempo (BPM).
+  2. The chord progressions (in Roman numeral analysis and standard chord names, e.g., I-V-vi-IV / C-G-Am-F) for the Verse, Chorus, and Bridge.
+  3. Brief musical notes on instrumentation and arrangement to evoke the right emotion for these lyrics.

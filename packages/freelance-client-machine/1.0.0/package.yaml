@@ -1,0 +1,20 @@
+name: freelance-client-machine
+version: 1.0.0
+type: pipeline
+inputs:
+  industry: string
+steps:
+  - id: niche
+    uses: niche-finder
+    with:
+      industry: "{{industry}}"
+
+  - id: cold_dm
+    uses: cold-dm-generator
+    with:
+      angle: "{{niche.output.angle}}"
+
+  - id: proposal
+    uses: proposal-writer
+    with:
+      dm: "{{cold_dm.output.message}}"

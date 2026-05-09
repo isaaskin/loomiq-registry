@@ -1,0 +1,18 @@
+name: hit-song-maker
+version: 1.0.0
+type: pipeline
+inputs:
+  theme: string
+  genre: string
+steps:
+  - id: lyrics
+    uses: lyric-generator
+    with:
+      theme: "{{theme}}"
+      genre: "{{genre}}"
+
+  - id: music
+    uses: chord-progression-generator
+    with:
+      lyrics: "{{lyrics.output.chorus}}"
+      genre: "{{genre}}"

@@ -1,0 +1,72 @@
+{
+  "packages": {
+    "youtube-growth-kit": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "script-writer": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "topic-generator": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "title-generator": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "niche-finder": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "proposal-writer": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "freelance-client-machine": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "cold-dm-generator": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "art-prompt-engineer": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "character-designer": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "lyric-generator": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "chord-progression-generator": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "hit-song-maker": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "article-angle-generator": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "interview-questions": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "interview-prep-kit": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "local-city-guide": {
+      "latest": "1.0.0",
+      "versions": ["1.0.0"]
+    }
+  }
+}

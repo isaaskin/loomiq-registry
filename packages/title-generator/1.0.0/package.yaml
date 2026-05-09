@@ -1,0 +1,23 @@
+name: title-generator
+version: 1.0.0
+type: prompt
+inputs:
+  script: string
+
+config:
+  temperature: 0.9
+
+output_format: json
+schema:
+  titles: string[]
+
+prompt: |
+  You are an expert YouTube thumbnail and title optimizer. Based on the following video script, generate 5 highly optimized, viral, and click-worthy YouTube titles:
+  
+  {{script}}
+  
+  Guidelines for titles:
+  - Keep them under 60 characters to avoid truncation on mobile.
+  - Create a "curiosity gap" (make the viewer feel they are missing out if they don't click).
+  - Use strong, emotional language without being overly clickbaity or misleading.
+  - Try different angles: one listicle, one question, one negative frame (e.g., "Stop doing X"), and two broad appeal titles.

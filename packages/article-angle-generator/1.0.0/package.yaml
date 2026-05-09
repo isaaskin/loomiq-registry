@@ -1,0 +1,24 @@
+name: article-angle-generator
+version: 1.0.0
+type: prompt
+inputs:
+  current_event: string
+
+config:
+  temperature: 0.8
+
+output_format: json
+schema:
+  headline: string
+  angle: string
+  target_publication: string
+  why_it_matters: string
+
+prompt: |
+  You are an award-winning editor-in-chief for a major publication. Look at this current event or broad topic:
+  
+  {{current_event}}
+  
+  Brainstorm a unique, contrarian, or deeply investigative journalism angle for a feature article. Move beyond the obvious news cycle. What is the hidden story? Who are the unseen victims or beneficiaries? 
+  
+  Provide a working headline, a summary of the unique angle, the type of publication this fits best (e.g., The Atlantic, Wired, local news), and why readers will care.

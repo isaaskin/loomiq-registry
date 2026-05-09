@@ -1,0 +1,26 @@
+name: cold-dm-generator
+version: 1.0.0
+type: prompt
+inputs:
+  angle: string
+
+config:
+  temperature: 0.8
+
+output_format: json
+schema:
+  message: string
+  subject_line_idea: string
+
+prompt: |
+  You are an expert B2B copywriter. Write a short, personalized, and non-salesy cold DM (e.g., for Twitter/X or LinkedIn) to pitch this specific service angle:
+  
+  {{angle}}
+  
+  The DM should:
+  1. Start with a relevant, non-creepy observation or compliment.
+  2. Briefly mention the core problem they might be facing.
+  3. Offer a free piece of value or insight related to the service angle (no hard sell).
+  4. End with a low-friction, casual call-to-action (e.g., "Mind if I send over a quick resource on this?").
+  
+  Keep it under 100 words. Focus on starting a conversation, not closing a deal.

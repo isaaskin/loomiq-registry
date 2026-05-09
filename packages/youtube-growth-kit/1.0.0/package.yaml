@@ -1,0 +1,20 @@
+name: youtube-growth-kit
+version: 1.0.0
+type: pipeline
+inputs:
+  niche: string
+steps:
+  - id: topic
+    uses: topic-generator
+    with:
+      niche: "{{niche}}"
+
+  - id: script
+    uses: script-writer
+    with:
+      topic: "{{topic.output.topic}}"
+
+  - id: title
+    uses: title-generator
+    with:
+      script: "{{script.output.script}}"

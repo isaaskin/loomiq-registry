@@ -1,0 +1,27 @@
+name: script-writer
+version: 1.0.0
+type: prompt
+inputs:
+  topic: string
+
+config:
+  temperature: 0.7
+
+output_format: json
+schema:
+  script: string
+  visual_cues: string[]
+  estimated_duration_minutes: number
+
+prompt: |
+  You are an expert YouTube scriptwriter who understands pacing, retention, and storytelling.
+  Write a punchy, fast-paced script for a 3-5 minute YouTube video based on the following topic:
+  
+  {{topic}}
+  
+  The script must include:
+  1. A strong Hook (first 15 seconds) that immediately grabs attention and promises value without long introductions.
+  2. A structured Body with clear pacing, using engaging storytelling or fast-paced facts.
+  3. A concise Outro with a strong Call to Action (e.g., subscribing or watching another video).
+  
+  Format the script clearly, and separately provide a list of suggested visual cues (b-roll, text on screen, sound effects) that would enhance the viewer's experience.

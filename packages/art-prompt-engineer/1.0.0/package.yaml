@@ -1,0 +1,29 @@
+name: art-prompt-engineer
+version: 1.0.0
+type: prompt
+inputs:
+  concept: string
+
+config:
+  temperature: 0.9
+
+output_format: json
+schema:
+  midjourney_prompt: string
+  dalle_prompt: string
+  visual_analysis: string
+
+prompt: |
+  You are an expert AI art prompt engineer for systems like Midjourney and DALL-E 3. Take this simple concept:
+  
+  {{concept}}
+  
+  And translate it into two highly detailed, professional AI image generation prompts (one optimized for Midjourney v6 using parameters like --v 6.0 --ar 16:9, and one optimized for DALL-E 3 natural language descriptions).
+  
+  Include specific details about:
+  1. Medium (e.g., oil painting, 35mm photography, digital 3D).
+  2. Lighting (e.g., cinematic, golden hour, volumetric).
+  3. Composition and framing.
+  4. Mood and color palette.
+  
+  Also provide a brief visual analysis explaining why these specific artistic choices will make the image compelling.

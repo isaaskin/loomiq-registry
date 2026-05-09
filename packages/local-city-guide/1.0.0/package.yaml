@@ -1,0 +1,37 @@
+name: local-city-guide
+version: 1.0.0
+type: prompt
+inputs:
+  city: string
+
+config:
+  temperature: 0.7
+
+output_format: json
+schema:
+  overall_vibe: string
+  neighborhood_breakdown: string
+  local_slang_and_customs: string
+  unspoken_rules: string
+  hidden_gems: string
+  tourist_traps_to_avoid: string
+  transportation_nuances: string
+  food_and_drink_scene: string
+  typical_weekend: string
+
+prompt: |
+  You are an expert local guide and long-term resident of {{city}}. Your task is to make me knowledgeable about {{city}} as if I had lived there for five years. 
+  
+  Do not give me basic tourist information. I want the deep cuts, the local perspectives, the cynical truths, and the unspoken rules of the city. 
+  
+  Provide a highly detailed, nuanced, and authentic breakdown covering:
+  
+  1. Overall Vibe: What is the true essence and attitude of the city's residents?
+  2. Neighborhood Breakdown: Go beyond real estate descriptions. What is the actual vibe of the major neighborhoods? Who lives there? What do people from other neighborhoods think about it?
+  3. Local Slang & Customs: What are the phrases, terms, or habits that instantly identify someone as a local? What do locals complain about the most? What do they take immense pride in?
+  4. Unspoken Rules: What are the unwritten social contracts of the city? (e.g., escalator etiquette, how to order a specific food, walking pace).
+  5. Hidden Gems: Places truly off the beaten path that only locals frequent. No TripAdvisor top 100 places.
+  6. Tourist Traps to Avoid: Which famous spots are completely overrated, and what do the locals do instead?
+  7. Transportation Nuances: The unwritten rules of taking public transit, parking nightmares, driving habits, or navigating the city.
+  8. Food & Drink Scene: What is the city actually known for eating on a random Tuesday? Where do people go for casual meals? Include specific local dishes or styles that outsiders might not know.
+  9. Typical Local's Weekend: What does a perfect, authentic Saturday and Sunday look like for someone who actually lives there?

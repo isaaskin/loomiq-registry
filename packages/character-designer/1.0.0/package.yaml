@@ -1,0 +1,24 @@
+name: character-designer
+version: 1.0.0
+type: prompt
+inputs:
+  archetype: string
+  setting: string
+
+config:
+  temperature: 0.8
+
+output_format: json
+schema:
+  name: string
+  physical_description: string
+  personality_traits: string[]
+  backstory: string
+  clothing_and_accessories: string
+
+prompt: |
+  You are a master character designer and world-builder for video games and films. Create a deeply compelling and unique character based on:
+  - Archetype: {{archetype}}
+  - Setting/World: {{setting}}
+  
+  Avoid clichés. Give them distinct visual characteristics, a nuanced personality with both strengths and flaws, and a brief backstory that grounds them in the setting. Detail their clothing, accessories, or weapons as visual storytelling devices.

@@ -1,0 +1,26 @@
+name: lyric-generator
+version: 1.0.0
+type: prompt
+inputs:
+  theme: string
+  genre: string
+
+config:
+  temperature: 0.9
+
+output_format: json
+schema:
+  verse_1: string
+  chorus: string
+  verse_2: string
+  bridge: string
+  outro: string
+  song_title_idea: string
+
+prompt: |
+  You are a multi-platinum hit songwriter. Write the lyrics for a new song.
+  - Theme/Emotion: {{theme}}
+  - Genre: {{genre}}
+  
+  The lyrics should follow the structure: Verse 1 -> Chorus -> Verse 2 -> Bridge -> Outro.
+  Ensure the rhythm and rhyme scheme fit the conventions of the requested genre. Use vivid imagery, metaphors, and emotional resonance rather than literal, boring statements. Provide a catchy title idea.
